@@ -17,11 +17,13 @@ of **Spikeout: Final Edition** (SEGA, 1999).
   don't have their own moves in Spikeout yet.
 - Next: the other fighters' moves, a proper character select, then the tool that builds the new ROM.
 
+![Hikaru on the docks, with a name and portrait on the game's own display](images/docks.jpg)
+
 | | |
 |---|---|
-| ![](images/lariat.jpg) | ![](images/combo.jpg) |
-| ![](images/charge.jpg) | ![](images/special.jpg) |
-| ![](images/sweep.jpg) | ![](images/throw.jpg) |
+| ![Running lariat](images/lariat.jpg)<br>Running lariat | ![Punch combo](images/combo.jpg)<br>Punch combo |
+| ![Charged punch](images/charge.jpg)<br>Charged punch | ![Special attack](images/special.jpg)<br>Special attack |
+| ![Sweep](images/sweep.jpg)<br>Sweep | ![Special throw](images/throw.jpg)<br>Special throw |
 
 ## The fighters
 
@@ -43,7 +45,7 @@ with nearly twice the triangles (White's hand: 88, then 166).
 
 **Swinging parts.** Spikers Battle moves hair, braids, sashes, coat tails and fringes with their own physics: Hikaru's
 two braids, Shenlong's waist cloth, Raphael's coat tails. Here is Tenshin from behind: Spikeout only has the knot;
-Spikers Battle adds the bow and two tails that swing as Tenshin moves.
+Spikers Battle adds the bow and two tails that swing as Tenshin moves. Both pictures are from inside Spikeout.
 
 ![Tenshin's back in both games](images/tenshin-back.jpg)
 
@@ -56,7 +58,12 @@ none: it joins the body parts to each other instead.
 **A little more detail overall.** White went from 1,521 to 1,785 triangles.
 
 One thing did *not* change: the back of Tenshin's waist is painted with the tattoo mirrored, so a stray bit of leaf
-shows up on the wrong side. The slip is in both games.
+shows up on the wrong side. The slip is in both games; the tails hide it in Spikers Battle.
+
+Close up, from left to right: the real Spikers Battle, our port, and Spikeout. The stray leaf is at the bottom of the
+last one, just above the belt.
+
+![Tenshin's lower back in Spikers Battle, the port and Spikeout](images/tenshin-waist.jpg)
 
 ## Why wasn't Spikers Battle a full Spikeout?
 
