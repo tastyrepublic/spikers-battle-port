@@ -1,5 +1,9 @@
 # Spikers Battle fighters in Spikeout
 
+<p align="center">
+  <a href="https://buymeacoffee.com/donfy"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black"></a>
+</p>
+
 An unofficial fan project that brings the fighters of **Spikers Battle** (SEGA, 2001) into the full co-op adventure
 of **Spikeout: Final Edition** (SEGA, 1999).
 
@@ -89,10 +93,13 @@ has been tried yet.
 ## Support the project
 
 Porting a fighter is slow, spare-time work, and there are 14 still to go. **Monthly support is what helps most**,
-because it lets the work carry on from one fighter to the next:
+because it lets the work carry on from one fighter to the next.
 
-**[Support every month on Buy Me a Coffee](https://buymeacoffee.com/donfy)** (enter any amount and tick
-**Make this monthly**). A one-time coffee is welcome too.
+<p align="center">
+  <a href="https://buymeacoffee.com/donfy"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-donfy-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
+</p>
+
+Enter any amount and tick **Make this monthly**. A one-time coffee is welcome too.
 
 ## Legal
 
