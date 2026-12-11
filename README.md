@@ -88,8 +88,11 @@ has been tried yet.
 
 ## Support the project
 
-If you would like to see all 15 fighters make it, you can help here:
-**[buymeacoffee.com/donfy](https://buymeacoffee.com/donfy)**
+Porting a fighter is slow, spare-time work, and there are 14 still to go. **Monthly support is what helps most**,
+because it lets the work carry on from one fighter to the next:
+
+**[Support every month on Buy Me a Coffee](https://buymeacoffee.com/donfy)** (enter any amount and tick
+**Make this monthly**). A one-time coffee is welcome too.
 
 ## Legal
 
