@@ -3,12 +3,12 @@
 An unofficial fan project that brings the fighters of **Spikers Battle** (SEGA, 2001) into the full co-op adventure
 of **Spikeout: Final Edition** (SEGA, 1999).
 
-![Hikaru in Spikeout](images/uppercut.jpg)
+[![Watch Hikaru in Spikeout on YouTube](images/video.jpg)](https://youtu.be/8KqTD6FvvWc)
 
 > **Work in progress, nothing to download yet.** This project has no ROMs or game files and never will. When it is
 > ready, it will be a tool: you give it your own copies of both games, and it builds the new version from them.
 
-**Video:** coming soon.
+**Watch the video:** [Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc), on YouTube.
 
 ## Where it is now
 
