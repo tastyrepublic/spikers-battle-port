@@ -1,0 +1,90 @@
+# Spikers Battle fighters in Spikeout
+
+An unofficial fan project that brings the fighters of **Spikers Battle** (SEGA, 2001) into the full co-op adventure
+of **Spikeout: Final Edition** (SEGA, 1999).
+
+![Hikaru in Spikeout](images/uppercut.jpg)
+
+> **Work in progress, nothing to download yet.** This project has no ROMs or game files and never will. When it is
+> ready, it will be a tool: you give it your own copies of both games, and it builds the new version from them.
+
+**Video:** coming soon.
+
+## Where it is now
+
+- **Hikaru is playable in a test build**, with the moves, throws and voice from Spikers Battle.
+- **All 15 fighters' models** are in, including the 7 hidden ones, with their swinging hair and clothes. The other 14
+  don't have their own moves in Spikeout yet.
+- Next: the other fighters' moves, a proper character select, then the tool that builds the new ROM.
+
+| | |
+|---|---|
+| ![](images/lariat.jpg) | ![](images/combo.jpg) |
+| ![](images/charge.jpg) | ![](images/special.jpg) |
+| ![](images/sweep.jpg) | ![](images/throw.jpg) |
+
+## The fighters
+
+Each pair is the same pose: Spikers Battle on the left, the same fighter standing in Spikeout on the right.
+
+![All 15 fighters, Spikers Battle beside Spikeout](images/fighters.jpg)
+
+Spike, White, Linda and Tenshin were already in Spikeout; these are their Spikers Battle versions. Hikaru, Fengli,
+Gorn and Alberto were new, and Bullet, Shenlong, Rudolf, Raphael, Kitty, Clay and Champ are hidden in the game.
+
+## What changed between the two games
+
+The two games look close, and much of Spikers Battle's art is Spikeout's. But the characters were reworked:
+
+**Hands.** Spikeout's fingers are one solid block, like a mitten. Spikers Battle gives every finger its own shape,
+with nearly twice the triangles (White's hand: 88, then 166).
+
+![White's hand in both games](images/hands.jpg)
+
+**Swinging parts.** Spikers Battle moves hair, braids, sashes, coat tails and fringes with their own physics: Hikaru's
+two braids, Shenlong's waist cloth, Raphael's coat tails. Here is Tenshin from behind: Spikeout only has the knot;
+Spikers Battle adds the bow and two tails that swing as Tenshin moves.
+
+![Tenshin's back in both games](images/tenshin-back.jpg)
+
+**Sharper textures.** Many are the same paintings at a higher resolution. The tattoo on Tenshin's back has twice the
+pixels.
+
+**Joints.** Spikeout covers the elbows, knees and hips with extra skin pieces rebuilt every frame. Spikers Battle has
+none: it joins the body parts to each other instead.
+
+**A little more detail overall.** White went from 1,521 to 1,785 triangles.
+
+One thing did *not* change: the back of Tenshin's waist is painted with the tattoo mirrored, so a stray bit of leaf
+shows up on the wrong side. The slip is in both games.
+
+## Why wasn't Spikers Battle a full Spikeout?
+
+Spikeout sends up to four players through a city, stage after stage. Spikers Battle kept the characters and the
+fighting, but made it a battle between players in closed arenas.
+
+We have found **no statement from the developers** about why. It was designed as a versus game, so it isn't clear that
+a full adventure was ever planned. Our guess is that it comes down to the time: by 2001 arcades were shrinking, SEGA
+was leaving the console business, and a versus game needs a few arenas and not a whole city of stages, enemies and
+bosses. Players at the time missed the adventure, and the game left many arcades quickly
+([Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%91%E3%82%A4%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88)).
+We know of no home version, so its new fighters have been hard to see ever since.
+
+## What if it finally came true?
+
+That is this project. Hikaru breaking through the docks. Shenlong, Rudolf and Raphael against Spikeout's bosses. Up to
+four players, each with a fighter who never had a story to play, in the whole game from the first stage to the last.
+
+The plan is for the finished ROM to run in the [Spikeout recompilation](https://github.com/tastyrepublic/spikeout-recomp),
+with its online play, then in emulators and on real hardware. **Those last two are a goal, not a promise:** neither
+has been tried yet.
+
+## Support the project
+
+If you would like to see all 15 fighters make it, you can help here:
+**[buymeacoffee.com/donfy](https://buymeacoffee.com/donfy)**
+
+## Legal
+
+Not affiliated with or endorsed by SEGA. Spikeout and Spikers Battle, their characters and their artwork belong to
+SEGA. The pictures here show work in progress. Please don't ask for ROMs.
