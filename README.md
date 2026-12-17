@@ -7,17 +7,20 @@
 An unofficial fan project that brings the fighters of **Spikers Battle** (SEGA, 2001) into the full co-op adventure
 of **Spikeout: Final Edition** (SEGA, 1999).
 
-[![Watch Hikaru in Spikeout on YouTube](images/video.jpg)](https://youtu.be/8KqTD6FvvWc)
+| | |
+|---|---|
+| [![Watch Fengli in Spikeout on YouTube](images/video-fengli.jpg)](https://youtu.be/6nyIsTPQw88)<br>**New:** Fengli | [![Watch Hikaru in Spikeout on YouTube](images/video.jpg)](https://youtu.be/8KqTD6FvvWc)<br>Hikaru |
 
 > **Work in progress, nothing to download yet.** This project has no ROMs or game files and never will. When it is
 > ready, it will be a tool: you give it your own copies of both games, and it builds the new version from them.
 
-**Watch the video:** [Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc), on YouTube.
+**Watch the videos on YouTube:** [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) and
+[Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc).
 
 ## Where it is now
 
-- **Hikaru is playable in a test build**, with the moves, throws and voice from Spikers Battle.
-- **All 15 fighters' models** are in, including the 7 hidden ones, with their swinging hair and clothes. The other 14
+- **Hikaru and Fengli are playable in a test build**, with their own moves, throws and voices from Spikers Battle.
+- **All 15 fighters' models** are in, including the 7 hidden ones, with their swinging hair and clothes. The other 13
   don't have their own moves in Spikeout yet.
 - Next: the other fighters' moves, a proper character select, then the tool that builds the new ROM.
 
@@ -92,7 +95,7 @@ has been tried yet.
 
 ## Support the project
 
-Porting a fighter is slow, spare-time work, and there are 14 still to go. **Monthly support is what helps most**,
+Porting a fighter is slow, spare-time work, and there are 13 still to go. **Monthly support is what helps most**,
 because it lets the work carry on from one fighter to the next.
 
 <p align="center">
