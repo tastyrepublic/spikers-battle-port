@@ -7,22 +7,69 @@
 An unofficial fan project that brings the fighters of **Spikers Battle** (SEGA, 2001) into the full co-op adventure
 of **Spikeout: Final Edition** (SEGA, 1999).
 
+<p align="center">
+  <a href="https://youtu.be/HcVYZ0QkIlg"><img src="images/select-hikaru.jpg" alt="Hikaru on Spikeout's new select screen" width="720"></a>
+  <br><sub><b>New:</b> Hikaru and Fengli with their own place in the game. <a href="https://youtu.be/HcVYZ0QkIlg">▶ Watch the video on YouTube</a></sub>
+</p>
+
+> **No ROMs or game files here, and there never will be.** The new version is made by a tool, the ROM builder: you
+> give it your own copies of both games, and it builds the new ROM from them on your computer.
+
+**Videos:** [Hikaru and Fengli: the new screens](https://youtu.be/HcVYZ0QkIlg) · [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) ·
+[Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc)
+
+## The ROM builder (coming soon)
+
+![The ROM builder](images/builder.jpg)
+
+A small program that makes the new ROM from your own sets:
+
+- **You give it:** Spikeout: Final Edition (`spikeofe.zip`), Spikers Battle (`spkrbtl.zip`) and Spikers Battle's disc
+  image (`gds-0005.chd`), with the names MAME uses. It finds the disc by itself when it sits beside `spkrbtl.zip`.
+- **It checks them first**, and tells you plainly when a file is the wrong one or damaged.
+- **It makes** `spikeoutx.zip` and the entry Supermodel 3 needs in its `Games.xml`. Your own files are never changed.
+- **It holds nothing from either game.** Everything in the new ROM comes from the sets you give it.
+
+The new ROM runs in **Supermodel 3**. Support in the [Spikeout recompilation](https://github.com/tastyrepublic/spikeout-recomp)
+comes next.
+
+## What the new ROM has
+
+**Two new fighters, added and not swapped in.** Hikaru and Fengli join the four original fighters, who all stay. They
+fight with their own moves, throws and voices from Spikers Battle.
+
+**A new select screen**, with room for all of Spikers Battle's fighters. The ones still being ported say *COMING SOON*.
+
 | | |
 |---|---|
-| [![Watch Fengli in Spikeout on YouTube](images/video-fengli.jpg)](https://youtu.be/6nyIsTPQw88)<br>**New:** Fengli | [![Watch Hikaru in Spikeout on YouTube](images/video.jpg)](https://youtu.be/8KqTD6FvvWc)<br>Hikaru |
+| ![Hikaru on the select screen](images/select-hikaru.jpg) | ![Fengli on the select screen](images/select-fengli.jpg) |
 
-> **Work in progress, nothing to download yet.** This project has no ROMs or game files and never will. When it is
-> ready, it will be a tool: you give it your own copies of both games, and it builds the new version from them.
+**A new continue screen.** When you continue, you can switch to any fighter, the new ones too, and each new fighter
+shouts as you pick them.
 
-**Watch the videos on YouTube:** [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) and
-[Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc).
+![The continue screen with Hikaru and Fengli](images/continue.jpg)
+
+**Linked play, 2 to 4 cabinets.** The new fighters appear on the *THE NEW TEAM* screens when a player joins, and play
+alongside everyone else.
+
+| | |
+|---|---|
+| ![Linked play, two cabinets](images/link-two.jpg) | ![Linked play, four cabinets](images/link-four.jpg) |
+
+**Their faces on the map** between stages, and a **second colour** for each new fighter, as the original fighters have.
+
+| | |
+|---|---|
+| ![New faces on the map](images/map-faces.jpg) | ![Fengli's second colour](images/colour-fengli.jpg) |
+
+![Hikaru's second colour](images/colour-hikaru.jpg)
 
 ## Where it is now
 
-- **Hikaru and Fengli are playable in a test build**, with their own moves, throws and voices from Spikers Battle.
+- **Hikaru and Fengli are done**: moves, throws, voices, the select and continue screens, the map, linked play.
 - **All 15 fighters' models** are in, including the 7 hidden ones, with their swinging hair and clothes. The other 13
   don't have their own moves in Spikeout yet.
-- Next: the other fighters' moves, a proper character select, then the tool that builds the new ROM.
+- **Now:** the ROM builder. **Then:** more fighters.
 
 ![Hikaru on the docks, with a name and portrait on the game's own display](images/docks.jpg)
 
@@ -89,9 +136,8 @@ We know of no home version, so its new fighters have been hard to see ever since
 That is this project. Hikaru breaking through the docks. Shenlong, Rudolf and Raphael against Spikeout's bosses. Up to
 four players, each with a fighter who never had a story to play, in the whole game from the first stage to the last.
 
-The plan is for the finished ROM to run in the [Spikeout recompilation](https://github.com/tastyrepublic/spikeout-recomp),
-with its online play, then in emulators and on real hardware. **Those last two are a goal, not a promise:** neither
-has been tried yet.
+The new ROM runs in Supermodel 3 now. Next it will run in the [Spikeout recompilation](https://github.com/tastyrepublic/spikeout-recomp),
+with its online play. Real hardware is a goal, not a promise: it hasn't been tried yet.
 
 ## Support the project
 
