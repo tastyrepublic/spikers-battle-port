@@ -1,62 +1,94 @@
-# Spikers Battle fighters in Spikeout
+<h1 align="center">Two new fighters just walked into Spikeout</h1>
+
+<p align="center"><b>Hikaru and Fengli from Spikers Battle (SEGA, 2001), playable in the co-op adventure of
+Spikeout: Final Edition (SEGA, 1999). Build the new ROM yourself, from your own copies of both games.</b></p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/donfy"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black"></a>
+  <a href="https://github.com/tastyrepublic/spikers-battle-port/releases/latest"><img alt="Download the ROM builder for Windows" src="https://img.shields.io/badge/Download-ROM%20Builder%20for%20Windows-ff5a14?style=for-the-badge"></a>
 </p>
-
-An unofficial fan project that brings the fighters of **Spikers Battle** (SEGA, 2001) into the full co-op adventure
-of **Spikeout: Final Edition** (SEGA, 1999).
 
 <p align="center">
-  <a href="https://youtu.be/HcVYZ0QkIlg"><img src="images/select-hikaru.jpg" alt="Hikaru on Spikeout's new select screen" width="720"></a>
-  <br><sub><b>New:</b> Hikaru and Fengli with their own place in the game. <a href="https://youtu.be/HcVYZ0QkIlg">▶ Watch the video on YouTube</a></sub>
+  <img src="images/fights.webp" alt="Hikaru and Fengli fighting in the car park, the mall, the street, an alley, the opera house and the food court" width="720">
+  <br><sub>Car park, mall, street, alley, opera house, food court: recorded in Supermodel 3 with a ROM made by the builder</sub>
 </p>
 
-> **No ROMs or game files here, and there never will be.** The new version is made by a tool, the ROM builder: you
-> give it your own copies of both games, and it builds the new ROM from them on your computer.
+<p align="center">
+  <a href="#build-it-in-three-steps">Build it</a> ·
+  <a href="#whats-in-the-new-rom">What's new</a> ·
+  <a href="#testers-wanted">Testers wanted</a> ·
+  <a href="#all-15-fighters">All 15 fighters</a> ·
+  <a href="#what-changed-between-the-two-games">The two games compared</a> ·
+  <a href="https://buymeacoffee.com/donfy">Buy me a coffee</a>
+</p>
 
-**Videos:** [Hikaru and Fengli: the new screens](https://youtu.be/HcVYZ0QkIlg) · [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) ·
+> [!IMPORTANT]
+> **No ROMs or game files here, and there never will be.** The builder holds nothing from either game: everything in the
+> new ROM comes from the files you give it. This is an unofficial fan project, not made or endorsed by SEGA.
+
+SEGA gave Spikers Battle new fighters, then kept them in closed arenas, with no city to fight through and no home version
+that we know of. Twenty-five years later, they finally get the adventure.
+
+**Watch:** [the new screens](https://youtu.be/HcVYZ0QkIlg) · [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) ·
 [Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc)
 
-## The ROM builder (coming soon)
+## Build it in three steps
 
 ![The ROM builder](images/builder.jpg)
 
-A small program that makes the new ROM from your own sets:
+**1. Choose your game files.** The builder checks each one, and tells you plainly if it's the wrong one or damaged.
 
-- **You give it:** Spikeout: Final Edition (`spikeofe.zip`), Spikers Battle (`spkrbtl.zip`) and Spikers Battle's disc
-  image (`gds-0005.chd`), with the names MAME uses. It finds the disc by itself when it sits beside `spkrbtl.zip`.
-- **It checks them first**, and tells you plainly when a file is the wrong one or damaged.
-- **It makes** `spikeoutx.zip` and the entry Supermodel 3 needs in its `Games.xml`. Your own files are never changed.
-- **It holds nothing from either game.** Everything in the new ROM comes from the sets you give it.
+| You need | What it is |
+|---|---|
+| `spikeofe.zip` | Spikeout: Final Edition |
+| `spkrbtl.zip` | Spikers Battle |
+| `gds-0005.chd` | Spikers Battle's disc, found by itself when it's in its usual place |
 
-The new ROM runs in **Supermodel 3**. Support in the [Spikeout recompilation](https://github.com/tastyrepublic/spikeout-recomp)
-comes next.
+**2. Press BUILD THE ROM.** It usually takes less than a minute, and your own files are never changed.
 
-## What the new ROM has
+**3. Add it to Supermodel 3.** Put `spikeoutx.zip` in the ROMs folder, beside `spikeofe.zip` (it needs both: the new file
+holds only what changed). Then copy the new entry into Supermodel's `Games.xml`; `README.txt` in the download shows how.
 
-**Two new fighters, added and not swapped in.** Hikaru and Fengli join the four original fighters, who all stay. They
-fight with their own moves, throws and voices from Spikers Battle.
+> [!WARNING]
+> **Don't replace Supermodel's own `Games.xml`** with the builder's: your other games would disappear from its list.
 
-**A new select screen**, with room for all of Spikers Battle's fighters. The ones still being ported say *COMING SOON*.
+The builder and its guide are in English, Traditional Chinese (繁體中文) and Japanese (日本語). It needs 64-bit Windows 10 or
+later and a graphics card with Vulkan. Windows may warn about an unknown program, because it isn't signed: *More info >
+Run anyway*.
+
+**[Download the ROM builder](https://github.com/tastyrepublic/spikers-battle-port/releases/latest)**
+
+## What's in the new ROM
+
+**Two fighters added, nobody replaced.** Spike, White, Linda and Tenshin all stay. Hikaru and Fengli bring their own
+moves, throws and voices from Spikers Battle, and take them through Spikeout's stages:
+
+| Hikaru | Fengli |
+|---|---|
+| ![Hikaru in the car park](images/stage-carpark.jpg) | ![Fengli's charged attack in the mall](images/stage-mall.jpg) |
+| ![Hikaru knocking down a street crowd](images/stage-street.jpg) | ![Fengli's charged attack in the alley](images/stage-alley.jpg) |
+| ![Hikaru in the opera house](images/stage-opera.jpg) | ![Fengli in the food court, a chair about to fly](images/stage-foodcourt.jpg) |
+
+**A new select screen,** with room for all of Spikers Battle's fighters. The next
+ones to be ported say *COMING SOON*.
 
 | | |
 |---|---|
 | ![Hikaru on the select screen](images/select-hikaru.jpg) | ![Fengli on the select screen](images/select-fengli.jpg) |
 
-**A new continue screen.** When you continue, you can switch to any fighter, the new ones too, and each new fighter
-shouts as you pick them.
+**Down, but not out.** The new continue screen lets you come back as someone else, and Hikaru and Fengli shout as you
+pick them.
 
 ![The continue screen with Hikaru and Fengli](images/continue.jpg)
 
-**Linked play, 2 to 4 cabinets.** The new fighters appear on the *THE NEW TEAM* screens when a player joins, and play
-alongside everyone else.
+**Bring your team.** On linked cabinets, 2 to 4 of them, the new fighters appear on the *THE NEW TEAM* screens when a
+player joins.
 
 | | |
 |---|---|
 | ![Linked play, two cabinets](images/link-two.jpg) | ![Linked play, four cabinets](images/link-four.jpg) |
 
-**Their faces on the map** between stages, and a **second colour** for each new fighter, as the original fighters have.
+**The small things too:** their faces on the map between stages, their names and portraits in the fight, and a second
+colour each, as the original fighters have.
 
 | | |
 |---|---|
@@ -64,22 +96,32 @@ alongside everyone else.
 
 ![Hikaru's second colour](images/colour-hikaru.jpg)
 
-## Where it is now
+## Testers wanted
 
-- **Hikaru and Fengli are done**: moves, throws, voices, the select and continue screens, the map, linked play.
-- **All 15 fighters' models** are in, including the 7 hidden ones, with their swinging hair and clothes. The other 13
-  don't have their own moves in Spikeout yet.
-- **Now:** the ROM builder. **Then:** more fighters.
+This is the first test version, so you may be the first person to try something. We'd most like to know about:
 
-![Hikaru on the docks, with a name and portrait on the game's own display](images/docks.jpg)
+- **A long run** with Hikaru or Fengli: how far did you get, and did anything look or sound wrong?
+- **The original four**: does anything play differently from before?
+- **Linked cabinets**, which haven't been tested yet with ROMs made by the builder
+- **Your PC**: did the builder start, and did it build?
 
-| | |
-|---|---|
-| ![Running lariat](images/lariat.jpg)<br>Running lariat | ![Punch combo](images/combo.jpg)<br>Punch combo |
-| ![Charged punch](images/charge.jpg)<br>Charged punch | ![Special attack](images/special.jpg)<br>Special attack |
-| ![Sweep](images/sweep.jpg)<br>Sweep | ![Special throw](images/throw.jpg)<br>Special throw |
+**[Tell us what you found](https://github.com/tastyrepublic/spikers-battle-port/issues)**: what you did, what you saw, your
+Windows version and graphics card, and a picture if you can. Please never post game files.
 
-## The fighters
+**Known limits:** Windows only for now. The announcer doesn't call the new fighters' names. The new ROM runs in
+Supermodel 3; [Spikeout Recomp](https://github.com/tastyrepublic/spikeout-recomp) can't run it yet.
+
+## Where it goes next
+
+- [x] **Hikaru**
+- [x] **Fengli**
+- [x] **The ROM builder**, first test version for Windows
+- [ ] The new ROM in [Spikeout Recomp](https://github.com/tastyrepublic/spikeout-recomp), with its online play
+- [ ] The other 13 fighters. Their models already stand in Spikeout, with their swinging hair and clothes; their moves
+  come next
+- [ ] Real hardware: a goal, not a promise. It hasn't been tried yet
+
+## All 15 fighters
 
 Each pair is the same pose: Spikers Battle on the left, the same fighter standing in Spikeout on the right.
 
@@ -136,8 +178,15 @@ We know of no home version, so its new fighters have been hard to see ever since
 That is this project. Hikaru breaking through the docks. Shenlong, Rudolf and Raphael against Spikeout's bosses. Up to
 four players, each with a fighter who never had a story to play, in the whole game from the first stage to the last.
 
-The new ROM runs in Supermodel 3 now. Next it will run in the [Spikeout recompilation](https://github.com/tastyrepublic/spikeout-recomp),
-with its online play. Real hardware is a goal, not a promise: it hasn't been tried yet.
+**Two of the fifteen are in. Thirteen to go.**
+
+![Hikaru on the docks](images/docks.jpg)
+
+| | |
+|---|---|
+| ![Running lariat](images/lariat.jpg)<br>Running lariat | ![Punch combo](images/combo.jpg)<br>Punch combo |
+| ![Charged punch](images/charge.jpg)<br>Charged punch | ![Special attack](images/special.jpg)<br>Special attack |
+| ![Sweep](images/sweep.jpg)<br>Sweep | ![Special throw](images/throw.jpg)<br>Special throw |
 
 ## Support the project
 
