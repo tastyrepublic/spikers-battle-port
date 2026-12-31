@@ -28,7 +28,12 @@ Spikeout: Final Edition (SEGA, 1999). Build the new ROM yourself, from your own 
 SEGA gave Spikers Battle new fighters, then kept them in closed arenas, with no city to fight through and no home version
 that we know of. Twenty-five years later, they finally get the adventure.
 
-**Watch:** [the new screens](https://youtu.be/HcVYZ0QkIlg) · [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) ·
+<p align="center">
+  <a href="https://youtu.be/0-fs3JSdbng"><img src="images/video-builder.jpg" alt="Watch the ROM builder video on YouTube" width="560"></a>
+  <br><sub><a href="https://youtu.be/0-fs3JSdbng">▶ <b>Watch the video</b></a>: how the builder works, and the new ROM in play (1:11)</sub>
+</p>
+
+**More videos:** [the new screens](https://youtu.be/HcVYZ0QkIlg) · [Fengli in Spikeout](https://youtu.be/6nyIsTPQw88) ·
 [Hikaru in Spikeout](https://youtu.be/8KqTD6FvvWc)
 
 ## Build it in three steps
